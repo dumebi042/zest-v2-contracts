@@ -1,3 +1,6 @@
 [submodule "local-testing/contracts/pyth"]
 	path = local-testing/contracts/pyth
 	url = https://github.com/stx-labs/stacks-pyth-bridge
+[submodule "lib/solmate"]
+	path = lib/solmate
+	url = https://github.com/transmissions11/solmate
